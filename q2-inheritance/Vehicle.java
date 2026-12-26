@@ -27,7 +27,7 @@ public Vehicle(String registrationNumber, int capacity, double baseFare) {
         return baseFare + (km * RATE_PER_KM);
     }
     public String getDetails() {
-        return "Reg: " + registrationNumber + "| Capacity: " + capacity ;
+        return "Reg: " + registrationNumber + " | Capacity: " + capacity ;
     }
 
 

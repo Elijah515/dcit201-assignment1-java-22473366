@@ -38,6 +38,11 @@ public class WalletTest {
                 } catch (IllegalArgumentException e) {
         System.out.println("Invalid phone number rejected: " + e.getMessage());
         }
-    }   
+            
+        System.out.println("\nFinal wallet balances:");
+        System.out.println(wallet1);
+        System.out.println(wallet2);
+        }
+}   
 
-}
+

@@ -8,7 +8,7 @@ public class MoMoWallet {
     private double balance;
     private double withdrawnToday;
     private int transactionCount;
-    private static final double DAILY_LIMIT = 5000.0;
+    public static final double DAILY_LIMIT = 5000.0;
 
     //Constructor
     public MoMoWallet(String ownerName, String phoneNumber, String pin) {
@@ -109,5 +109,5 @@ public class MoMoWallet {
     @Override
     public String toString() {
         return ownerName + " (" + getMaskedPhone() + "): GHS "+ String.format("%.2f", balance);
-}
+    }
 }

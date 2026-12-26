@@ -57,6 +57,10 @@ Successful PIN change: true
 Incorrect old PIN.
 Incorrect old PIN: false
 Invalid phone number rejected: Invalid phone number.
+
+Final wallet balances:
+John Stack (024****567): GHS 4500.00
+Kofi Mensah (024****321): GHS 500.00
 ```
 
 
