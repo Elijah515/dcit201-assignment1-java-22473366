@@ -4,7 +4,7 @@
 **Student ID:** 22473366\
 **Course:** DCIT 201 - Programming I\
 **Academic Year:** 2026/2027\
-**Repository:** \[Insert your public GitHub repository link\]
+**Repository:** https://github.com/Elijah515/dcit201-assignment1-java-22473366
 
 ## Project Structure
 
@@ -56,7 +56,7 @@ Same wallet transfer: false
 Successful PIN change: true
 Incorrect old PIN.
 Incorrect old PIN: false
-Invalid phone number rejected: Invalid phone number\Paste your Q1 output here.
+Invalid phone number rejected: Invalid phone number.
 ```
 
 
@@ -93,6 +93,12 @@ java PayrollTest
 
 **Program Output:**
 ```text
+Staff ID: EMP001 | Name: Ama | Role: Salaried | Pay: GHS 3000.0
+Staff ID: EMP002 | Name: Kofi | Role: Hourly | Pay: GHS 3800.0
+Staff ID: EMP003 | Name: Yaw | Role: Commission | Pay: GHS 3000.0
+Staff ID: EMP004 | Name: Akosua | Role: Intern | Pay: GHS 1200.0
+Total Payroll: GHS 11000.0
+10% Bonus: GHS 300.0
 15% Bonus: GHS 450.0
 Ama is on a fixed amount.
 Kofi worked 180.0 hours.
@@ -117,7 +123,7 @@ Channel: Email | Recipient: student@gmail.com | Message: Your examination timeta
 Channel: Push | Recipient: tok_1234567890 | Message: You have a new notification. | Cost: GHS 0.0
 Failed: Invalid recipient
 
-Total Notification Cost: GHS 0.15000000000000002
+Total Notification Cost: GHS 0.15
 
 === Scheduling Notifications ===
 SMS scheduled for 2026-12-27 09:00
