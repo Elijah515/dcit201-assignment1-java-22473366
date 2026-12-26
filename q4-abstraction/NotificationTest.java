@@ -42,7 +42,7 @@ public class NotificationTest {
 
         double totalCost = service.sendAll();
 
-        System.out.println("\nTotal Notification Cost: GHS " + totalCost);
+        System.out.printf("Total Notification Cost: GHS %.2f%n", totalCost);
 
         System.out.println("\n=== Scheduling Notifications ===");
 
